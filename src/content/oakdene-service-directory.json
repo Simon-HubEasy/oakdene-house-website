@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "v6",
-    "lastVerified": "2026-12-01",
-    "generatedAt": "2026-12-01",
+    "lastVerified": "2026-12-02",
+    "generatedAt": "2026-12-02",
     "totalServices": 320,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
@@ -166,12 +166,12 @@
     {
       "name": "<empty>",
       "description": "No specific LGA — service is national/statewide/online",
-      "count": 30
+      "count": 13
     },
     {
       "name": "Blacktown",
       "description": "Western Sydney — largest LGA in NSW",
-      "count": 48
+      "count": 50
     },
     {
       "name": "Multi-LGA (Western Sydney)",
@@ -181,12 +181,12 @@
     {
       "name": "Parramatta",
       "description": "Western Sydney — central CBD",
-      "count": 35
+      "count": 37
     },
     {
       "name": "Sydney",
       "description": "City of Sydney CBD",
-      "count": 20
+      "count": 22
     },
     {
       "name": "Multi-LGA (South Western Sydney)",
@@ -196,7 +196,7 @@
     {
       "name": "Cumberland",
       "description": "Western Sydney — Auburn / Merrylands area",
-      "count": 10
+      "count": 11
     },
     {
       "name": "The Hills",
@@ -206,7 +206,7 @@
     {
       "name": "Canterbury-Bankstown",
       "description": "South-West Sydney",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Inner West",
@@ -236,7 +236,7 @@
     {
       "name": "Hawkesbury",
       "description": "Outer NW Sydney",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Other NSW",
@@ -316,6 +316,38 @@
     {
       "name": "Across Western Sydney",
       "count": 2
+    },
+    {
+      "name": "Darebin",
+      "count": 1
+    },
+    {
+      "name": "Boroondara",
+      "count": 1
+    },
+    {
+      "name": "North Sydney",
+      "count": 1
+    },
+    {
+      "name": "Wollongong",
+      "count": 1
+    },
+    {
+      "name": "Newcastle",
+      "count": 1
+    },
+    {
+      "name": "Dubbo Regional",
+      "count": 1
+    },
+    {
+      "name": "ACT",
+      "count": 1
+    },
+    {
+      "name": "Willoughby",
+      "count": 1
     }
   ],
   "otherDirectories": [
@@ -1803,7 +1835,7 @@
       "serviceType": "Community Support",
       "contact": {
         "phone": "1300 275 227",
-        "email": null,
+        "email": "info@baptistcare.org.au",
         "website": "https://baptistcare.org.au/bridging-the-gap/"
       },
       "social": {
@@ -1846,7 +1878,7 @@
       },
       "location": {
         "suburb": "Preston",
-        "lga": null,
+        "lga": "Darebin",
         "coverage": "National"
       },
       "identifiers": {
@@ -1906,7 +1938,7 @@
       },
       "location": {
         "suburb": "Hawthorn",
-        "lga": null,
+        "lga": "Boroondara",
         "coverage": "National"
       },
       "identifiers": {
@@ -1928,7 +1960,7 @@
       "contact": {
         "phone": "02 4637 2355",
         "email": null,
-        "website": "https://www.campbelltownmedicalanddental.com.au/urgent-care-clinic/"
+        "website": "https://www.urgentcarenetworkaustralia.com.au/location/campbelltown-urgent-care"
       },
       "social": {},
       "location": {
@@ -2024,7 +2056,7 @@
       },
       "location": {
         "suburb": "North Sydney",
-        "lga": null,
+        "lga": "North Sydney",
         "coverage": "Unknown"
       },
       "identifiers": {
@@ -2045,7 +2077,7 @@
       "serviceType": "Medicare Urgent Care Clinic",
       "contact": {
         "phone": "02 8580 1790",
-        "email": null,
+        "email": "ucc.carlton@bupa.com.au",
         "website": "https://www.bupa.com.au/medical/urgent-care-clinics/carlton-urgent-care-clinic"
       },
       "social": {},
@@ -3352,7 +3384,7 @@
       },
       "location": {
         "suburb": "Pitt Town",
-        "lga": null,
+        "lga": "Hawkesbury",
         "coverage": "Unknown"
       },
       "identifiers": {
@@ -3435,7 +3467,7 @@
       "categoryGroup": "Health & Community",
       "serviceType": "Community Support",
       "contact": {
-        "phone": "1300 24",
+        "phone": "1300 242 322",
         "email": "support@forwhenhelpline.org.au",
         "website": "https://forwhenhelpline.org.au/"
       },
@@ -3758,7 +3790,7 @@
       },
       "location": {
         "suburb": "Bankstown",
-        "lga": null,
+        "lga": "Canterbury-Bankstown",
         "coverage": "National"
       },
       "identifiers": {
@@ -3969,7 +4001,7 @@
       },
       "location": {
         "suburb": "Mount Druitt",
-        "lga": null,
+        "lga": "Blacktown",
         "coverage": "Local"
       },
       "identifiers": {
@@ -4324,7 +4356,7 @@
       },
       "location": {
         "suburb": "Wollongong",
-        "lga": null,
+        "lga": "Wollongong",
         "coverage": "Other NSW"
       },
       "identifiers": {
@@ -4436,7 +4468,7 @@
       "contact": {
         "phone": "(02) 9601 7777",
         "email": "info@justicesupportcentre.org.au",
-        "website": "https://justicesupportcentre.org.au/"
+        "website": "https://jsc.org.au/"
       },
       "social": {
         "facebook": "https://www.facebook.com/justicesupportcentrensw",
@@ -5252,7 +5284,7 @@
       "contact": {
         "phone": "02 9349 9001",
         "email": null,
-        "website": "https://www.maroubramedicalanddental.com.au/urgent-care-clinic/"
+        "website": "https://www.urgentcarenetworkaustralia.com.au/location/maroubra-medicare-urgent-care-clinic/"
       },
       "social": {},
       "location": {
@@ -5437,7 +5469,7 @@
       },
       "location": {
         "suburb": "Newcastle",
-        "lga": null,
+        "lga": "Newcastle",
         "coverage": "Other NSW"
       },
       "identifiers": {
@@ -5631,7 +5663,7 @@
       },
       "location": {
         "suburb": "Mount Druitt",
-        "lga": null,
+        "lga": "Blacktown",
         "coverage": "Regional"
       },
       "identifiers": {
@@ -5816,7 +5848,7 @@
       },
       "location": {
         "suburb": "Dubbo",
-        "lga": null,
+        "lga": "Dubbo Regional",
         "coverage": "National"
       },
       "identifiers": {
@@ -6065,7 +6097,7 @@
       },
       "location": {
         "suburb": "Sydney",
-        "lga": null,
+        "lga": "Sydney",
         "coverage": "National"
       },
       "identifiers": {
@@ -6112,9 +6144,9 @@
       "categoryGroup": "Mental Health & AOD",
       "serviceType": "Statewide intake",
       "contact": {
-        "phone": "0280 936 778",
+        "phone": "1800 011 511",
         "email": null,
-        "website": null
+        "website": "https://www.health.nsw.gov.au/mentalhealth/Pages/Mental-Health-Line.aspx"
       },
       "social": {
         "facebook": "https://www.facebook.com/NewSouthWalesHealth",
@@ -6334,7 +6366,7 @@
       },
       "location": {
         "suburb": "Parramatta",
-        "lga": null,
+        "lga": "Parramatta",
         "coverage": "Unknown"
       },
       "identifiers": {
@@ -6932,7 +6964,7 @@
       },
       "location": {
         "suburb": "Sydney",
-        "lga": null,
+        "lga": "Sydney",
         "coverage": "National"
       },
       "identifiers": {
@@ -8068,7 +8100,7 @@
       "categoryGroup": "Mental Health & AOD",
       "serviceType": "Detox / Rehabilitation",
       "contact": {
-        "phone": null,
+        "phone": "0428 610 322",
         "email": null,
         "website": "https://sydneydetoxandrehab.com/"
       },
@@ -8311,8 +8343,8 @@
       "categoryGroup": "Mental Health & AOD",
       "serviceType": "Residential Rehabilitation",
       "contact": {
-        "phone": null,
-        "email": null,
+        "phone": "02 4776 8800",
+        "email": "info@one80tc.org",
         "website": "https://www.one80tc.org"
       },
       "social": {
@@ -8825,7 +8857,7 @@
       },
       "location": {
         "suburb": "Merrylands",
-        "lga": null,
+        "lga": "Cumberland",
         "coverage": "Regional"
       },
       "identifiers": {
@@ -8916,7 +8948,7 @@
       },
       "location": {
         "suburb": "Turner",
-        "lga": null,
+        "lga": "ACT",
         "coverage": "National"
       },
       "identifiers": {
@@ -9498,7 +9530,7 @@
       },
       "location": {
         "suburb": "Artarmon",
-        "lga": null,
+        "lga": "Willoughby",
         "coverage": "Unknown"
       },
       "identifiers": {
@@ -9562,7 +9594,7 @@
       },
       "location": {
         "suburb": "Parramatta",
-        "lga": null,
+        "lga": "Parramatta",
         "coverage": "National"
       },
       "identifiers": {
@@ -9698,7 +9730,7 @@
       "contact": {
         "phone": "02 8868 3865",
         "email": null,
-        "website": "https://www.wentworthvillemedical.com.au/urgent-care/"
+        "website": "https://www.urgentcarenetworkaustralia.com.au/location/wentworthville-medicare-urgent-care-clinic/"
       },
       "social": {},
       "location": {
@@ -10118,7 +10150,7 @@
       "serviceType": "Community Support",
       "contact": {
         "phone": "1800 845 198",
-        "email": null,
+        "email": "admin@fasstt.org.au",
         "website": "https://www.fasstt.org.au/witness-to-war/"
       },
       "social": {},
